@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suresh Hot Foods</title>
+<meta name="claude:search" content="Website for a Nellore neyyi karam dosa shop branded NKD. Shows the round red NKD stamp logo, the story of the dish, a menu, how ghee karam dosa is made, and directions and timings. Maroon, saffron and gold temple-board look, like a restaurant landing page.">
+<link rel="icon" href="nkd-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&family=Ramaraja&display=swap" rel="stylesheet">
+<style>
+/* VOICE: devotional warmth — a Tirumala-style shop with a Nellore tawa
+   IDEA: temple board and gopuram — kumkum maroon, saffron, temple gold, Tirunamam
+   PICTURE: layered ghee karam dosa on the tawa, gopuram outline rising behind
+   COLOUR+TYPE: maroon ground, saffron + gold, ivory; Rozha One + Mukta, Ramaraja for Telugu
+   LAYOUT: maroon hero, gold temple trims between bands, ivory menu, maroon visit, deep footer */
+:root{color-scheme:light dark;--red:#5a0f12;--red2:#3f0a0c;--gold:#e0b04a;--saff:#e8862a;--bink:light-dark(#9a2a14,#f0c060);--ghee:light-dark(#fbf0dc,#2a1410);--bg:light-dark(#fff8ec,#1a0b09);--ink:light-dark(#2a0f0a,#f6e6cf);--soft:light-dark(#7a5340,#cfb092);--leaf:#4a0d10;--card:light-dark(#fffdf7,#22100c);--line:light-dark(#ecd3a8,#4a2a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.5vw,48px)}
+.te{font-family:Ramaraja,Mukta,serif}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.trim{height:12px;background:conic-gradient(from 135deg at 50% 0,var(--gold) 90deg,transparent 0) 0 0/16px 12px,var(--red2)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:var(--red2);color:#fff7e6}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:"Rozha One",serif;font-weight:400;font-size:22px;letter-spacing:.3px}
+.logo img{width:44px;height:auto;flex:none;display:block}
+.nav{border-bottom:1px solid rgba(224,176,74,.35)}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.links a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:600px){.links{width:100%;justify-content:space-between}.links a{padding:8px 6px}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><img src="nkd-logo.webp" alt="NKD Nellore Neyyi Karam Dosa logo" width="44" height="42"><b>Suresh Hot Foods</b></a>
+  <div class="links"><a href="#story">Story</a><a href="#since">Since 1978</a><a href="#menu">Menu</a><a href="#ghee">Why ghee</a><a href="#visit">Visit</a></div>
+</div></nav>
+<div class="trim" aria-hidden="true"></div>
+
+<style>
+.hero{background:var(--red);color:#fff7e6;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 65%,rgba(232,134,42,.38),transparent 60%),radial-gradient(ellipse at 10% 0%,rgba(224,176,74,.15),transparent 50%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:0;height:1px;background:linear-gradient(90deg,transparent,#e0b04a,transparent)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;position:relative}
+.kick{font-size:clamp(20px,2.4vw,26px);color:var(--gold);margin:0 0 10px}
+.hero h1{font-size:clamp(46px,7vw,84px)}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p.lede{font-size:clamp(17px,1.6vw,19px);max-width:34em;margin:18px 0 26px;color:#f3dcc0}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn.g{background:linear-gradient(180deg,#f2c25a,#e8862a);color:#3f0a0c}.btn.o{border-color:rgba(224,176,74,.7);color:#f1e7d6}
+.tawa{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.steam path{animation:rise 3.2s ease-in-out infinite;opacity:0}
+.steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
+@keyframes rise{0%{opacity:0;transform:translateY(20px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-40px)}}
+.gopuram{position:absolute;right:3%;bottom:0;height:94%;width:auto;opacity:.16;pointer-events:none}
+.badge{width:clamp(110px,13vw,150px);height:auto;display:block;margin:0 0 16px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+@media(max-width:760px){.gopuram{right:50%;transform:translateX(50%);height:60%}.hero .wrap{grid-template-columns:1fr}.tawa{max-width:460px;margin:0 auto}}
+</style>
+<header class="hero band" id="top">
+  <svg class="gopuram" viewBox="0 0 300 400" aria-hidden="true" fill="#e0b04a">
+    <path d="M30 400V330H270V400H175V362Q150 335 125 362V400Z"/>
+    <path d="M45 326L60 272H240L255 326Z"/><path d="M66 268L78 220H222L234 268Z"/><path d="M84 216L94 172H206L216 216Z"/><path d="M100 168L108 128H192L200 168Z"/><path d="M114 124L120 92H180L186 124Z"/>
+    <path d="M104 88Q104 66 150 66Q196 66 196 88Z"/>
+    <path d="M120 64Q120 52 126 46Q132 52 132 64Z"/><path d="M144 64Q144 46 150 36Q156 46 156 64Z"/><path d="M168 64Q168 52 174 46Q180 52 180 64Z"/>
+    <g fill="#5a0f12"><rect x="140" y="282" width="20" height="30" rx="10"/><rect x="142" y="228" width="16" height="26" rx="8"/><rect x="144" y="180" width="12" height="22" rx="6"/></g>
+  </svg>
+  <div class="wrap">
+  <div>
+    <img class="badge" src="nkd-logo.webp" alt="NKD, Nellore Neyyi Karam Dosa, since 1978" width="150" height="142">
+    <p class="kick te">నెయ్యి కారం దోశ · నెల్లూరు</p>
+    <h1>Nellore's neyyi karam dosa<span>made the way it should be.</span></h1>
+    <p class="lede">A thin white dosa, a bold layer of red karam, chutney spread over it, and pure ghee poured on the hot tawa till the edges turn golden. At Suresh Hot Foods, that's the dish the whole city queues for.</p>
+    <div class="cta">
+      <a class="btn g" href="#menu">See the menu</a>
+      <a class="btn o" href="#visit">Find the shop</a>
+    </div>
+  </div>
+  <svg class="tawa" viewBox="0 0 600 470" role="img" aria-label="A white dosa on a hot iron tawa, layered with red karam and chutney, with ghee pouring from a steel ladle">
+    <defs>
+      <radialGradient id="iron" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#4a4440"/><stop offset=".7" stop-color="#25211f"/><stop offset="1" stop-color="#121010"/></radialGradient>
+      <radialGradient id="dosa" cx="45%" cy="42%" r="60%"><stop offset="0" stop-color="#fffdf7"/><stop offset=".55" stop-color="#f6efe0"/><stop offset=".85" stop-color="#ead9b4"/><stop offset="1" stop-color="#d6b26e"/></radialGradient>
+      <radialGradient id="karam" cx="45%" cy="45%" r="60%"><stop offset="0" stop-color="#c8361f"/><stop offset="1" stop-color="#8e1d10"/></radialGradient>
+      <radialGradient id="chut" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#f7f1dc"/><stop offset="1" stop-color="#e3d6ad"/></radialGradient>
+      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f2f4"/><stop offset=".5" stop-color="#b9bdc3"/><stop offset="1" stop-color="#7d838b"/></linearGradient>
+      <linearGradient id="stream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4cf6a"/><stop offset="1" stop-color="#e2a83a"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f2a33a" stop-opacity=".5"/><stop offset="1" stop-color="#e8862a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="300" cy="420" rx="250" ry="30" fill="#000" opacity=".35"/>
+    <ellipse cx="300" cy="300" rx="285" ry="155" fill="url(#glow)"/>
+    <ellipse cx="300" cy="290" rx="250" ry="125" fill="#0a0908"/>
+    <ellipse cx="300" cy="280" rx="250" ry="125" fill="url(#iron)"/>
+    <ellipse cx="300" cy="280" rx="236" ry="116" fill="none" stroke="#e0b04a" stroke-width="1.5" opacity=".35"/>
+    <path d="M70 240 Q120 180 230 168" fill="none" stroke="#8a807a" stroke-width="3" opacity=".3" stroke-linecap="round"/>
+    <!-- 1. white dosa base -->
+    <ellipse cx="300" cy="279" rx="200" ry="95" fill="#5a4a30" opacity=".5"/>
+    <ellipse cx="300" cy="273" rx="196" ry="92" fill="url(#dosa)"/>
+    <g fill="#d9c49a" opacity=".45"><circle cx="170" cy="255" r="3"/><circle cx="215" cy="325" r="2.5"/><circle cx="440" cy="245" r="3"/><circle cx="420" cy="325" r="2.5"/><circle cx="150" cy="295" r="2"/><circle cx="470" cy="290" r="3"/><circle cx="330" cy="200" r="2.5"/><circle cx="260" cy="205" r="2"/></g>
+    <!-- 2. red karam -->
+    <path d="M175 265 Q225 200 320 204 Q425 210 432 270 Q420 335 305 340 Q195 338 175 265Z" fill="url(#karam)"/>
+    <g fill="#e2573a" opacity=".6"><circle cx="220" cy="250" r="3"/><circle cx="410" cy="300" r="3"/><circle cx="380" cy="230" r="2.5"/></g>
+    <!-- 3. chutney spread over karam -->
+    <path d="M215 270 Q250 228 318 230 Q392 234 398 274 Q388 312 310 316 Q232 314 215 270Z" fill="url(#chut)"/>
+    <g fill="#cdbd8c" opacity=".7"><circle cx="260" cy="262" r="2"/><circle cx="300" cy="290" r="2.5"/><circle cx="345" cy="255" r="2"/><circle cx="365" cy="292" r="2"/><circle cx="280" cy="300" r="1.8"/></g>
+    <g fill="#b33a22" opacity=".7"><circle cx="240" cy="285" r="2"/><circle cx="335" cy="300" r="2"/><circle cx="375" cy="262" r="1.8"/></g>
+    <!-- 4. ghee pooling -->
+    <g fill="#f4cf6a"><ellipse cx="318" cy="268" rx="34" ry="11" opacity=".85"/><ellipse cx="250" cy="300" rx="12" ry="4" opacity=".7"/><ellipse cx="385" cy="305" rx="14" ry="5" opacity=".7"/><ellipse cx="145" cy="270" rx="9" ry="3.5" opacity=".6"/><ellipse cx="462" cy="265" rx="10" ry="3.5" opacity=".6"/></g>
+    <ellipse cx="310" cy="265" rx="14" ry="4" fill="#fff4cc" opacity=".9"/>
+    <!-- ghee stream + steel ladle -->
+    <path d="M362 86 Q330 150 320 262" stroke="url(#stream)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M362 90 Q338 150 330 240" stroke="#fff4cc" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+    <path d="M520 20 L395 70" stroke="url(#steel)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M340 60 Q345 38 380 42 L410 50 Q420 82 392 96 Q360 106 345 92 Z" fill="url(#steel)"/>
+    <path d="M346 66 Q365 60 405 64" stroke="#e6c262" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g class="steam" fill="none" stroke="#f1e7d6" stroke-width="5" stroke-linecap="round">
+      <path d="M210 195 q-18 -30 0 -60 q18 -30 0 -60"/>
+      <path d="M440 200 q18 -30 0 -60 q-18 -30 0 -60"/>
+      <path d="M150 225 q-14 -26 0 -52 q14 -26 0 -52"/>
+    </g>
+  </svg>
+</div></header>
+
+<div class="trim" aria-hidden="true"></div>
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.story p{margin:16px 0 0;max-width:36em}
+.facts{display:grid;gap:14px}
+.fact{background:var(--ghee);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center}
+.fact svg{width:52px;height:52px}
+.fact b{display:block;font-size:19px}
+.fact span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.story .wrap{grid-template-columns:1fr}}
+</style>
+<section class="story band" id="story"><div class="wrap">
+  <div>
+    <h2>A Nellore evening ritual</h2>
+    <p>In Nellore, karam dosa isn't breakfast. It's what the city eats as the sun goes down: families, students and office crowds gathering at the counter, waiting for the next dosa off the tawa.</p>
+    <p>Suresh Hot Foods has built its name on that one dish. Every dosa is roasted to order, spread with fiery red karam and finished with a generous pour of ghee, so it reaches you crisp, hot and fragrant.</p>
+    <p class="te" style="font-size:22px;color:var(--bink)">వేడి వేడిగా, నెయ్యితో.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#3f0a0c"/><path d="M14 30 q12 -18 24 0" stroke="#e0b04a" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="26" cy="20" r="4" fill="#e0b04a"/></svg><div><b>Roasted to order</b><span>Straight from the tawa to your plate, never kept waiting.</span></div></div>
+    <div class="fact"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#e0b04a"/><path d="M26 10 q-10 16 -10 24 a10 10 0 0 0 20 0 q0 -8 -10 -24z" fill="#fff3d6"/></svg><div><b>Real ghee</b><span>Poured hot on the dosa, the way neyyi karam is meant to be.</span></div></div>
+    <div class="fact"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#e8862a"/><path d="M15 34 q4 -16 22 -18 q-2 18 -22 18z" fill="#f2ebdd"/><path d="M15 34 L32 20" stroke="#e8862a" stroke-width="2"/></svg><div><b>Nellore-style karam</b><span>Bold red chilli heat, the signature of the city's dosa.</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.since{background:var(--red2);color:#f6e6cf;position:relative;overflow:hidden}
+.since::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 25% 50%,rgba(232,134,42,.22),transparent 60%);pointer-events:none}
+.since .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center;position:relative}
+.phone{width:min(100%,340px);margin:0 auto;border-radius:36px;padding:10px;background:#120304;border:1px solid rgba(224,176,74,.45);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:28px;background:#000;object-fit:cover}
+.since .kick2{color:var(--gold);font-size:19px;margin:0 0 8px}
+.since h2 span{color:var(--gold)}
+.since p.l{margin:16px 0 22px;max-width:34em;color:#e8d3b6}
+.eras{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.eras button{all:unset;box-sizing:border-box;width:100%;min-height:48px;display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:center;padding:10px 16px;border-radius:14px;cursor:pointer;border:1px solid transparent;transition:background .2s,border-color .2s}
+.eras button:hover{background:rgba(255,255,255,.06)}
+.eras button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.eras button.on{background:rgba(224,176,74,.14);border-color:rgba(224,176,74,.55)}
+.eras b{font-family:"Rozha One",serif;font-weight:400;font-size:26px;color:var(--gold);white-space:nowrap}
+.eras span{font-size:16px}
+.vctl{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.vctl button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(224,176,74,.6);background:transparent;color:#f6e6cf;font:700 15px Mukta,sans-serif;cursor:pointer}
+@media(max-width:760px){.since .wrap{grid-template-columns:1fr}.phone{width:min(100%,300px)}.eras button{grid-template-columns:72px minmax(0,1fr)}}
+</style>
+<section class="since band" id="since"><div class="wrap">
+  <div class="phone"><video id="sinceVid" src="since1978.mp4" poster="since1978.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated story of the shop from a 1978 cart to today's NKD counter"></video></div>
+  <div>
+    <p class="kick2">NKD · Nellore Neyyi Karam Dosa</p>
+    <h2>Since 1978. <span>Times changed, the taste didn't.</span></h2>
+    <p class="l">From one cart and one tawa to the counter Nellore queues at every evening. The street, the crowd and the phones changed. The dosa, the karam and the ghee stayed the same.</p>
+    <ol class="eras" id="eras"></ol>
+    <div class="vctl"><button type="button" id="vPlay">Pause</button></div>
+  </div>
+</div></section>
+<div class="trim" aria-hidden="true"></div>
+
+<style>
+.menu{background:var(--ghee);color:var(--ink)}
+.menu .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.menu .head p{margin:0;max-width:30em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.item.star{background:#5a0f12;color:#f1e7d6;border-color:#e0b04a}
+.item h3{font-size:24px}
+.item .te{font-size:17px;color:var(--bink)}.item.star .te{color:var(--gold)}
+.item p{margin:4px 0 0;font-size:15px;opacity:.85}
+.tag{position:absolute;top:18px;right:18px;background:#e0b04a;color:#3f0a0c;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px}
+.menu .note{color:var(--soft)}
+</style>
+<section class="menu band" id="menu"><div class="wrap">
+  <div class="head">
+    <h2>What's on the tawa</h2>
+    <p>Come for the neyyi karam dosa. Stay for one more.</p>
+  </div>
+  <div class="grid" id="menuGrid"></div>
+</div></section>
+
+<style>
+.ghee .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border:0}
+.steps .n{font-family:"Rozha One",serif;font-size:40px;line-height:1;color:var(--bink)}
+.steps b{display:block;font-size:19px}
+.steps span{color:var(--soft);font-size:15px}
+.pour{width:100%;max-width:360px;height:auto;margin:0 auto;display:block}
+@media(max-width:760px){.ghee .wrap{grid-template-columns:1fr}.pour{max-width:240px}}
+</style>
+<section class="ghee band" id="ghee"><div class="wrap">
+  <svg class="pour" viewBox="0 0 300 300" role="img" aria-label="Ghee being poured from a small steel ladle">
+    <circle cx="150" cy="150" r="140" fill="var(--ghee)"/>
+    <path d="M60 90 L170 70 Q205 64 210 95 L212 110 Q190 132 150 128 L70 112 Z" fill="#c9ccd1"/>
+    <path d="M70 104 L205 98 Q195 124 150 124 L74 112Z" fill="#9ea3aa"/>
+    <path d="M200 112 Q205 160 198 230" stroke="#e2a83a" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <ellipse cx="190" cy="245" rx="70" ry="16" fill="#f6efe0" stroke="#d6b26e" stroke-width="2"/>
+    <ellipse cx="190" cy="242" rx="42" ry="8" fill="#ffe7a0"/>
+  </svg>
+  <div>
+    <h2>Why it's called <span class="te">నెయ్యి</span> karam</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b>A white dosa base</b><span>Thin batter spread on a seasoned tawa, cooked till crisp but still white.</span></div></li>
+      <li><span class="n">2</span><div><b>Red karam</b><span>The spicy red chilli paste goes on next, the heart of Nellore's version.</span></div></li>
+      <li><span class="n">3</span><div><b>Chutney over the karam</b><span>A layer of chutney spread on top balances the heat.</span></div></li>
+      <li><span class="n">4</span><div><b>Ghee, poured generously</b><span>Neyyi goes on last, soaking in until the edges turn golden and fragrant.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+.visit{background:var(--leaf);color:#f1e7d6}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.visit p{max-width:32em}
+.rows{display:grid;gap:12px;margin-top:20px}
+.row{background:rgba(255,255,255,.04);border:1px solid rgba(224,176,74,.25);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}
+.row b{color:var(--gold)}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn.w{background:linear-gradient(180deg,#f2c25a,#e8862a);color:#3f0a0c}.btn.l{border-color:rgba(224,176,74,.7);color:#f1e7d6}
+.visit .note{color:#a99c88}
+.insta{background:#3f0a0c;border:1px solid rgba(224,176,74,.35);border-radius:24px;padding:26px}
+.insta h3{font-size:30px;margin-bottom:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}
+.tiles i{aspect-ratio:1;border-radius:12px;display:block}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}.row{grid-template-columns:90px minmax(0,1fr)}}
+</style>
+<section class="visit band" id="visit"><div class="wrap">
+  <div>
+    <h2>Come hungry, come early</h2>
+    <p>The best dosa is the one eaten hot at the counter. Evenings get busy, so a short wait is part of the experience.</p>
+    <div class="rows" id="info"></div>
+    <div class="acts" id="acts"></div>
+  </div>
+  <div class="insta">
+    <h3>Follow the tawa</h3>
+    <p style="margin:0">Fresh dosa videos, behind-the-counter stories and the people who make it happen, on Instagram.</p>
+    <div class="tiles" id="tiles"></div>
+    <a class="btn w" id="igBtn" href="https://www.instagram.com/">Follow on Instagram</a>
+  </div>
+</div></section>
+
+<div class="trim" aria-hidden="true"></div>
+<style>
+footer{background:#2a0708;color:#d9cdb8;border-top:1px solid rgba(224,176,74,.3);padding:36px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{font-family:"Rozha One",serif;font-weight:400;font-size:24px;color:#e0b04a}
+footer small{font-size:14px;opacity:.75}
+</style>
+<footer><div class="wrap">
+  <img src="nkd-logo.webp" alt="NKD logo" width="72" height="68" style="display:block;height:auto">
+  <div style="flex:1"><b>Suresh Hot Foods</b><br><span class="te">నెయ్యి కారం దోశ · నెల్లూరు</span></div>
+  <small>© <span id="yr"></span> Suresh Hot Foods, Nellore</small>
+</div></footer>
+
+<script>
+{
+  // Shop settings: replace these before going live.
+  const SHOP = {
+    address: "Radha Mahal Street, Nellore",
+    hours: "2 PM – 11 PM, daily",
+    phone: "",            // e.g. "+919876543210"
+    whatsapp: "",         // number with country code, no +
+    instagram: "",        // handle without @
+    maps: ""              // Google Maps share link
+  };
+
+  const MENU = [
+    {n:"Neyyi Karam Dosa", t:"నెయ్యి కారం దోశ", d:"The signature. White dosa, red karam, chutney, then pure ghee poured till the edges go golden.", star:true},
+    {n:"Karam Dosa", t:"కారం దోశ", d:"All the Nellore heat, roasted in oil for a lighter bite."},
+    {n:"Onion Karam Dosa", t:"ఉల్లి కారం దోశ", d:"Chopped onions pressed into the karam for crunch and sweetness."},
+    {n:"Neyyi Plain Dosa", t:"నెయ్యి దోశ", d:"No spice, all ghee. For the ones who like it mild."},
+    {n:"Masala Dosa", t:"మసాలా దోశ", d:"Spiced potato filling folded inside a crisp dosa."},
+    {n:"Idli", t:"ఇడ్లీ", d:"Soft steamed idlis while you wait for your dosa."}
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  document.getElementById("menuGrid").innerHTML = MENU.map(m => `
+    <article class="item${m.star ? " star" : ""}">
+      ${m.star ? '<span class="tag">Signature</span>' : ""}
+      <h3>${esc(m.n)}</h3><span class="te">${esc(m.t)}</span><p>${esc(m.d)}</p>
+    </article>`).join("");
+
+  const rows = [
+    ["Where", SHOP.address],
+    ["When", SHOP.hours],
+    ["Call", SHOP.phone]
+  ].filter(r => r[1]);
+  document.getElementById("info").innerHTML = rows.map(r => `<div class="row"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join("");
+
+  const acts = [];
+  const mapsUrl = SHOP.maps || "https://www.google.com/maps/search/" + encodeURIComponent("Suresh Hot Foods " + SHOP.address);
+  acts.push(`<a class="btn w" href="${esc(mapsUrl)}">Get directions</a>`);
+  if (SHOP.whatsapp) acts.push(`<a class="btn l" href="https://wa.me/${esc(SHOP.whatsapp)}">WhatsApp</a>`);
+  if (SHOP.phone) acts.push(`<a class="btn l" href="tel:${esc(SHOP.phone)}">Call ${esc(SHOP.phone)}</a>`);
+  document.getElementById("acts").innerHTML = acts.join("");
+
+  if (SHOP.instagram) {
+    const ig = document.getElementById("igBtn");
+    ig.href = "https://www.instagram.com/" + encodeURIComponent(SHOP.instagram) + "/";
+    ig.textContent = "Follow @" + SHOP.instagram;
+  }
+
+  const shades = ["#2a231c","#e0b04a","#8e1d10","#f2ebdd","#3a3026","#b88f38"];
+  document.getElementById("tiles").innerHTML = shades.map(c => `<i style="background:radial-gradient(circle at 40% 40%,rgba(255,255,255,.35),transparent 60%),${c}"></i>`).join("");
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  const ERAS = [
+    {y:"1978", t:0, d:"One cart, one tawa, one recipe."},
+    {y:"1990s", t:4.6, d:"A small shop. The street found us."},
+    {y:"2000s", t:9.0, d:"A bigger board, a longer queue."},
+    {y:"2010s", t:13.4, d:"Nellore's evening ritual."},
+    {y:"2020", t:17.8, d:"Masks on. Tawa still hot."},
+    {y:"Today", t:22.2, d:"Gen Z calls it NKD."}
+  ];
+  const vid = document.getElementById("sinceVid"), list = document.getElementById("eras"), playBtn = document.getElementById("vPlay");
+  list.innerHTML = ERAS.map((e, i) => `<li><button type="button" data-i="${i}"><b>${esc(e.y)}</b><span>${esc(e.d)}</span></button></li>`).join("");
+  const btns = [...list.querySelectorAll("button")];
+  btns.forEach(b => b.addEventListener("click", () => {
+    vid.currentTime = ERAS[+b.dataset.i].t + 0.6;
+    vid.play().catch(() => {});
+  }));
+  const mark = () => {
+    let k = 0; ERAS.forEach((e, i) => { if (vid.currentTime >= e.t + 0.3) k = i; });
+    btns.forEach((b, i) => b.classList.toggle("on", i === k));
+  };
+  vid.addEventListener("timeupdate", mark); mark();
+  playBtn.addEventListener("click", () => { if (vid.paused) vid.play().catch(() => {}); else vid.pause(); });
+  vid.addEventListener("play", () => playBtn.textContent = "Pause");
+  vid.addEventListener("pause", () => playBtn.textContent = "Play");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) vid.pause();
+}
+</script>
+</body>
+</html>
